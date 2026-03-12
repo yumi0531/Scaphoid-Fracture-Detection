@@ -1,0 +1,8 @@
+# dataset.yaml
+path: /home/yumi/image_processing/scaphoid_fracture_detection/ip_2/custom_dataset_txt/fracture_detection # 資料集根目錄
+train: train  # 訓練圖片的相對路徑
+val: val      # 驗證圖片的相對路徑
+
+nc: 1  # 類別數
+task: obb
+names: ['Fracture']  # 類別名稱
